@@ -2,6 +2,10 @@
 
 https://danger.systems/js/guides/getting_started.html#including-danger
 
+## Danger API Dcoumentation
+
+https://danger.systems/js/reference.html
+
 ## Bot information
 
 Bot name: `budgematic-bot`
