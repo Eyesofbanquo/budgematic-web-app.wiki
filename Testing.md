@@ -19,3 +19,9 @@ These tests will look to _only_ test single dependencies in the project. Tests s
 - [Chai HTTP](https://www.chaijs.com/plugins/chai-http/)
 
 These tests will test the server itself using mock data.
+
+***
+
+### Resources
+
+[Building a project with TypeScript, Express, Mocha and Chai](https://dev.to/oliverjumpertz/building-a-project-with-typescript-express-mocha-and-chai-13fc)
