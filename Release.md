@@ -9,3 +9,5 @@ Github action dependency: https://github.com/marketplace/actions/automatic-relea
 
 - System: Heroku
   - Heroku also handles `automatic deployment`.
+
+[**Release help**](https://devcenter.heroku.com/articles/getting-started-with-nodejs#deploy-the-app)
