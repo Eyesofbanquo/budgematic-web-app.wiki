@@ -1,6 +1,12 @@
 *Powered by [draw.io](draw.io)*
 
-### Diagram
+# Resources
+
+- [Generate UUID values](https://www.uuidgenerator.net/version4)
+- [Explains how to form associations using `Sequelize`](https://stackoverflow.com/questions/60190182/sequelize-hasmany-and-belongsto-issue)
+- [Explains how to include relations in `Sequelize` query](https://stackoverflow.com/questions/49613328/sequelize-how-to-reverse-query-in-hasmany)
+
+# Diagram
 
 ![Untitled Diagram drawio (2)](https://user-images.githubusercontent.com/15867030/200641037-77845738-2ea3-4466-b9ec-5954fc76287c.png)
 
